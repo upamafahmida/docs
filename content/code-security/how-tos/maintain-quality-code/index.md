@@ -12,7 +12,6 @@ children:
   - /set-up-code-coverage
   - /interpret-results
   - /set-pr-thresholds
-  - /restrict-code-coverage
   - /unblock-your-pr
 redirect_from:
   - /code-security/code-quality/how-tos
